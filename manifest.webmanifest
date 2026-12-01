@@ -1,0 +1,18 @@
+{
+  "id": "./",
+  "name": "Vista Geomatics House Stakeout",
+  "short_name": "House Stakeout",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#edf3f5",
+  "theme_color": "#102d3d",
+  "icons": [
+    {
+      "src": "./icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
